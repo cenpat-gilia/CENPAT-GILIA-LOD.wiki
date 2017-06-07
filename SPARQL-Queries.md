@@ -2,11 +2,11 @@ This page aims to show how the different types of observations of species can be
 
 ### 1- Number of species observations per country
 
-```
+```ruby
 PREFIX dc: <http://purl.org/dc/terms/>
 PREFIX geo-pos: <http://www.w3.org/2003/01/geo/wgs84_pos#>
 PREFIX geo-ont: <http://www.geonames.org/ontology#>
-select  ?country (count(?s) as ?count)  
+SELECT  ?country (COUNT(?s) as ?count)  
 { 
     ?s a dc:Location.
     ?s geo-ont:countryCode ?country.   
@@ -16,7 +16,7 @@ GROUP BY ?country
 ```
 ### 1- Number of species observations per country
 
-```
+```ruby
 PREFIX dc: <http://purl.org/dc/terms/>
 PREFIX geo-pos: <http://www.w3.org/2003/01/geo/wgs84_pos#>
 PREFIX geo-ont: <http://www.geonames.org/ontology#>
