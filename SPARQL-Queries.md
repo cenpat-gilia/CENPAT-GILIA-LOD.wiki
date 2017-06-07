@@ -1,6 +1,6 @@
 This page aims to show how the different types of observations of species can be retrieved, complemented with information of another datasets and filtered by submitting SPARQL queries to the endpoint http://crowd.fi.uncoma.edu.ar:3333/sparql.
 
-### 1- Number of species observations per country
+### 1- Number of species observations per country.
 
 ```ruby
 PREFIX dc: <http://purl.org/dc/terms/>
@@ -14,7 +14,7 @@ SELECT  ?country (COUNT(?s) as ?count)
 GROUP BY ?country
 
 ```
-### 1- Number of species observations per country
+### 1- Number of observed species grouped by scientific name.
 
 ```ruby
 PREFIX dc: <http://purl.org/dc/terms/>
