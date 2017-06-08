@@ -6,5 +6,5 @@ Publishing data as Linked Data involves a mapping and conversion process from th
 
 * In the second step, data are converted to RDF triples using RDF Refine http://refine.deri.ie/, which is an extension of OpenRefine. Therefore, the tool provides consistent URI schemes meaning that the very same resources will be mapped to the same URIs for each dataset.
 
-* In the third step RDF triples transformed in the above step are stored in GraphBD platform which contains a SPARQL engine and a reasoner. Developers who want to use public data can use SPARQL queries for accessing the data, without the need of processing the initial files. See 
+* In the third step RDF triples transformed in the above step are stored in GraphBD platform which contains a SPARQL engine and a reasoner. Developers who want to use public data can use SPARQL queries for accessing the data, without the need of processing the initial files. See https://github.com/cenpat-gilia/CENPAT-GILIA-LOD/wiki/SPARQL-Queries for examples of uses.
 
