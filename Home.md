@@ -10,9 +10,4 @@
 
 
 
-
-***
-![](http://arobis.cenpat-conicet.gob.ar/assets/images/logo-cenpat-rrr-600x142-59.png)
-![](http://se.fi.uncoma.edu.ar/robots/images/facultaddeinformatica.png)
-
-
+![](https://github.com/cenpat-gilia/CENPAT-GILIA-LOD/blob/master/footer.png)
