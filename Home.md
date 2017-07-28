@@ -1,6 +1,6 @@
 ### #  Welcome to CENPAT linked open Biodiversity dataset wiki!
 
-* Goals
+* [Goals](https://github.com/cenpat-gilia/CENPAT-GILIA-LOD/wiki/Goals)
 * Architecture
 
 
