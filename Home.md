@@ -5,9 +5,3 @@
 
 
 
-
-
-
-
-
-![](https://github.com/cenpat-gilia/CENPAT-GILIA-LOD/blob/master/footer.png)
