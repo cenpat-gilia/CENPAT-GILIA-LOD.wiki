@@ -5,7 +5,7 @@ Publishing data as LD involves data cleaning, mapping and conversion processes f
 
 ***
 ### 1. Data Extraction, Cleaning and Reconciliation Process
-The DwC-A are manually extracted from the IPT repository and their occurrences files (occurrence.txt) are processed using OpenRefine tool. 
+The DwC-A are manually extracted from the IPT repository and their occurrences files (occurrence.txt) are processed using OpenRefine tool.  There occurrences are cleaned and converted to standardised data types such as dates, numerical values, etc. and empty columns are removed. OpenRefine also allows adding reconciliation services based on SPARQL endpoints, which return candidate resources from external datasets to be matched to fields in the local datasets.
 
 ### 2. RDF Schema Alignment and URI Definition
 
