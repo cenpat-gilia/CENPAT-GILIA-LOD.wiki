@@ -12,12 +12,14 @@ After cleaning and reconciling, data are converted to RDF triples using RDF Refi
 
 In order to generate URI for each resource, in this approach we used GREL (General Refine Expression Language) also provided by OpenRefine, the general structure of the URIs is described below:
 
-http://[base uri]/[DwC class]/[value]
+`http://[base uri]/[DwC class]/[value]`
 
 where: [base uri] is the one specifies in Table 1, [DwC class] is the respective DwC class and [value] is the value of the cells in the file of occurrences. It is also important to note that the generated URIs are instances of the classes defined in the DwC standard. Finally, the resulting RDF triple for an occurrence is:
 
 `SUBJECT : <base_uri / occurrence / f6bbf85d -85 ea -4605 -87 fa - d81aca73a1cd >
+
 PREDICATE : rdf : type
+
 OBJECT : dwc : Occurrence`
 
 
