@@ -1,4 +1,4 @@
-Publishing data as LD involves data cleaning, mapping and conversion processes from DwC-A to RDF triples. The architecture of such a process is shown in the figure and has been structured as described below.
+Publishing data as Linked Data involves data cleaning, mapping and conversion processes from Darwin Core Archives (DwC-A) to RDF triples. The architecture of such a process is shown in the figure and has been structured as described below.
 
 ![](https://writelatex.s3.amazonaws.com/kjrqwyrtzbjb/uploads/2037/13748231/1.png)
 
